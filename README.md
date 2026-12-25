@@ -2,11 +2,11 @@
 
 <h3 align="center">
   Original creator & current main maintainer of
-  <a href="https://github.com/Egonex-AI/Understand-Anything">Understand Anything</a>
+  <a href="https://github.com/KnowifyLab/Understand-Anything">Understand Anything</a>
 </h3>
 
 <p align="center">
-  Independently built and grew it from 0 → 55k+ GitHub stars · Now maintained under EgonexAI
+  Independently built and grew it from 0 → 97k+ GitHub stars · Now maintained under KnowifyLab
 </p>
 
 * 🔭 I’m currently working on LLM agents, multimodal AI, and multi-agent collaboration.
